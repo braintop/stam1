@@ -9,14 +9,6 @@ const app = express();
 let students = [
   { id: 1, name: 'John', age: 20 },
   { id: 2, name: 'Jane', age: 21 },
-  { id: 3, name: 'Jim', age: 22 },
-  { id: 4, name: 'Jill', age: 23 },
-  { id: 5, name: 'Jack', age: 24 },
-  { id: 6, name: 'Jill', age: 25 },
-  { id: 7, name: 'Jack', age: 26 },
-  { id: 8, name: 'Jill', age: 27 },
-  { id: 9, name: 'Jack', age: 28 },
-  { id: 10, name: 'Jill', age: 29 },
 ];
 
 
